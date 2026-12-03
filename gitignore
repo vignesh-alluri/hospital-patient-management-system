@@ -1,0 +1,22 @@
+# Compiled output
+*.exe
+*.out
+*.o
+*.obj
+hospital
+
+# Runtime data files (patient records)
+patients.dat
+temp.dat
+*.dat
+
+# Word documents / reports (code-only repo)
+*.docx
+*.doc
+~$*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
